@@ -1,0 +1,13 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Disallow: /login
+Disallow: /register
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /reports
+Disallow: /evidence
+Disallow: /assessment
+Disallow: /collaboration
+Disallow: /settings
+
+Sitemap: https://qualistat-auditor.com/sitemap.xml
